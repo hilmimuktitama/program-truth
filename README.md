@@ -1,5 +1,8 @@
 # Program Truth
 
+> **Archived (December 2026).** This project is no longer maintained. The code
+> stays here for reference, and no further releases are planned.
+
 [![Quality](https://github.com/hilmimuktitama/program-truth/actions/workflows/quality.yml/badge.svg)](https://github.com/hilmimuktitama/program-truth/actions/workflows/quality.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
